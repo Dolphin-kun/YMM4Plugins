@@ -11,7 +11,7 @@
 |アーチ配置|v1.2|[ArcText](https://github.com/Dolphin-kun/ArcText)|映像エフェクト|1,177|[0](https://github.com/Dolphin-kun/ArcText/issues)|
 |エフェクトトリガー|v2.0|[EffectTrigger](https://github.com/Dolphin-kun/EffectTrigger)|映像エフェクト|425|[0](https://github.com/Dolphin-kun/EffectTrigger/issues)|
 |シャッフルテキスト|v1.1|[ShuffleText](https://github.com/Dolphin-kun/ShuffleText)|映像エフェクト|729|[0](https://github.com/Dolphin-kun/ShuffleText/issues)|
-|リリックモーションしながら登場退場|v3.0.1|[LyricMotion](https://github.com/Dolphin-kun/LyricMotion)|映像エフェクト|1,372|[1](https://github.com/Dolphin-kun/LyricMotion/issues)|
+|リリックモーションしながら登場退場|v3.0.1|[LyricMotion](https://github.com/Dolphin-kun/LyricMotion)|映像エフェクト|1,377|[1](https://github.com/Dolphin-kun/LyricMotion/issues)|
 |動体検知|v2.0.0|[MotionDetection](https://github.com/Dolphin-kun/MotionDetection)|映像エフェクト|843|[0](https://github.com/Dolphin-kun/MotionDetection/issues)|
 |パーツ分解|更新終了|[PartsSplitter](https://github.com/Dolphin-kun/PartsSplitter)|映像エフェクト|1,020|[0](https://github.com/Dolphin-kun/PartsSplitter/issues)|
 |残像|更新終了|[Afterimage](https://github.com/Dolphin-kun/Afterimage)|映像エフェクト|1,092|[0](https://github.com/Dolphin-kun/Afterimage/issues)|
@@ -19,19 +19,19 @@
 |LaTeX数式|v1.2.0|[FormulaText](https://github.com/Dolphin-kun/FormulaText)|図形|370|[0](https://github.com/Dolphin-kun/FormulaText/issues)|
 |YMM4エクスプローラー|更新終了|[YMM4FileExplorer](https://github.com/Dolphin-kun/YMM4FileExplorer)|ツール|1,027|[0](https://github.com/Dolphin-kun/YMM4FileExplorer/issues)|
 |YMM4クリップボード|v1.1.0|[YMM4Clipboard](https://github.com/Dolphin-kun/YMM4Clipboard)|ツール|341|[0](https://github.com/Dolphin-kun/YMM4Clipboard/issues)|
-|テキスト分割|v2.0.0|[TextSplitter](https://github.com/Dolphin-kun/TextSplitter)|ツール|570|[0](https://github.com/Dolphin-kun/TextSplitter/issues)|
+|テキスト分割|v2.0.0|[TextSplitter](https://github.com/Dolphin-kun/TextSplitter)|ツール|571|[0](https://github.com/Dolphin-kun/TextSplitter/issues)|
 |スコープモニター|v1.0.0|[ScopeMonitorTool](https://github.com/Dolphin-kun/ScopeMonitorTool)|ツール|205|[1](https://github.com/Dolphin-kun/ScopeMonitorTool/issues)|
-|物理演算|v2.2.0|[YMM4Physics2D](https://github.com/Dolphin-kun/YMM4Physics2D)|映像エフェクト|779|[1](https://github.com/Dolphin-kun/YMM4Physics2D/issues)|
+|物理演算|v2.2.0|[YMM4Physics2D](https://github.com/Dolphin-kun/YMM4Physics2D)|映像エフェクト|784|[1](https://github.com/Dolphin-kun/YMM4Physics2D/issues)|
 |動画プロキシ|更新終了|[ProxyVideoSource](https://github.com/Dolphin-kun/ProxyVideoSource)|動画読み込み|229|[0](https://github.com/Dolphin-kun/ProxyVideoSource/issues)|
 |YMM4GameHub|更新終了|[YMM4GameHub](https://github.com/Dolphin-kun/YMM4GameHub)|その他|77|[0](https://github.com/Dolphin-kun/YMM4GameHub/issues)|
-|ツールボックス|v4.0.0|[ToolBoxPlugin](https://github.com/Dolphin-kun/ToolBoxPlugin)|ツール|383|[1](https://github.com/Dolphin-kun/ToolBoxPlugin/issues)|
-|3Dプレビュー|v3.2.0|[YMM43D](https://github.com/Dolphin-kun/YMM43D)|図形 / ツール / 映像エフェクト|918|[0](https://github.com/Dolphin-kun/YMM43D/issues)|
-|共同編集|v2.1.0|[MultiUserEdit](https://github.com/Dolphin-kun/MultiUserEdit)|ツール|1,513|[0](https://github.com/Dolphin-kun/MultiUserEdit/issues)|
-|YMM4Craft|v1.1.1-plugin|[YMM4Craft](https://github.com/Dolphin-kun/YMM4Craft)|図形|216|[0](https://github.com/Dolphin-kun/YMM4Craft/issues)|
+|ツールボックス|v4.0.0|[ToolBoxPlugin](https://github.com/Dolphin-kun/ToolBoxPlugin)|ツール|385|[1](https://github.com/Dolphin-kun/ToolBoxPlugin/issues)|
+|3Dプレビュー|v3.2.0|[YMM43D](https://github.com/Dolphin-kun/YMM43D)|図形 / ツール / 映像エフェクト|928|[0](https://github.com/Dolphin-kun/YMM43D/issues)|
+|共同編集|v2.1.0|[MultiUserEdit](https://github.com/Dolphin-kun/MultiUserEdit)|ツール|1,528|[0](https://github.com/Dolphin-kun/MultiUserEdit/issues)|
+|YMM4Craft|v1.1.1-plugin|[YMM4Craft](https://github.com/Dolphin-kun/YMM4Craft)|図形|217|[0](https://github.com/Dolphin-kun/YMM4Craft/issues)|
 |EncodeNavi|v1.1.0|[EncodeNavi](https://github.com/Dolphin-kun/EncodeNavi)|ツール|106|[0](https://github.com/Dolphin-kun/EncodeNavi/issues)|
-|プリセットスタジオ|v2.0.0|[PresetStudio](https://github.com/Dolphin-kun/PresetStudio)|ツール|148|[1](https://github.com/Dolphin-kun/PresetStudio/issues)|
+|プリセットスタジオ|v2.0.0|[PresetStudio](https://github.com/Dolphin-kun/PresetStudio)|ツール|150|[1](https://github.com/Dolphin-kun/PresetStudio/issues)|
 
 <!-- PLUGIN_TABLE_END -->
 
 ### 最終更新日
-<!-- UPDATED_AT --> 2026/12/17
+<!-- UPDATED_AT --> 2026/12/18
